@@ -123,9 +123,6 @@ streamlit run app.py
 
 **Sai Lakshmi**
 
-MCA Student
-
-NMAM Institute of Technology, Nitte
 
 ---
 
